@@ -1,0 +1,13 @@
+	let tokenizer = require('mathtokenizer')
+	let A = tokenizer.tokenize("f1(x+2)")
+	console.log(A)
+	/*Code produced:
+		[
+		  token { type: 'function', value: 'f1' },
+		  token { type: 'ldelimiter', value: '(' },
+		  token { type: 'variable', value: 'x' },
+		  token { type: 'operator', value: '+' },
+		  token { type: 'number', value: '2' },
+		  token { type: 'rdelimiter', value: ')' }
+		]
+	*/
